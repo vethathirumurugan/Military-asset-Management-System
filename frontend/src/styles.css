@@ -1,0 +1,31 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#fff;
+  --accent:#1f6feb;
+  --muted:#666;
+}
+
+body{ margin:0; font-family:Inter,system-ui,Arial; background:var(--bg); color:#111; }
+.header{ display:flex; align-items:center; justify-content:space-between; padding:12px 20px; background:var(--card); box-shadow:0 2px 6px rgba(0,0,0,0.05); position:sticky; top:0; z-index:10;}
+.header h1{ margin:0; font-size:18px;}
+.header nav a{ margin-right:12px; text-decoration:none; color:var(--accent); }
+.header nav button{ margin-left:8px; }
+
+.main{ padding:20px; }
+
+.card{ background:var(--card); padding:16px; border-radius:8px; box-shadow:0 2px 6px rgba(10,10,10,0.04); margin-bottom:16px; }
+.filters input, .card input, .card select{ display:block; padding:8px; margin:8px 0; width:100%; box-sizing:border-box; border:1px solid #ddd; border-radius:4px; }
+button{ padding:8px 12px; border-radius:6px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+button:disabled{ opacity:0.6; cursor:not-allowed; }
+
+.cards{ display:flex; gap:12px; flex-wrap:wrap; margin-top:12px; }
+.card{ min-width:180px; flex:1; }
+.card.clickable{ cursor:pointer; }
+
+.table{ width:100%; border-collapse:collapse; background:var(--card); }
+.table th, .table td{ padding:8px 10px; border-bottom:1px solid #eee; text-align:left; }
+
+.msg{ color:var(--muted); margin-top:8px; }
+
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.4); }
+.modal-content{ background:var(--card); padding:20px; border-radius:8px; width:400px; }

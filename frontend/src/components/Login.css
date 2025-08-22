@@ -1,0 +1,61 @@
+.card {
+  max-width: 350px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+.card h2 {
+  margin-bottom: 1.5rem;
+}
+
+.card input {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.card input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.15);
+  outline: none;
+}
+
+.card button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.card button:hover,
+.card button:focus {
+  background: #0056b3;
+}
+
+.card .msg {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+  min-height: 1.2em;
+}
+
+.card span {
+  transition: color 0.2s;
+}
+
+.card span:hover,
+.card span:focus {
+  color: #0056b3;
+  text-decoration: underline;
+}

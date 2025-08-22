@@ -1,0 +1,85 @@
+.bg-white {
+  background: #fff;
+}
+
+.p-8 {
+  padding: 2rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.shadow-md {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+}
+
+.max-w-md {
+  max-width: 400px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+}
+
+.font-bold {
+  font-weight: bold;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-red-500 {
+  color: #d32f2f;
+}
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
+
+input, select {
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.15);
+}
+
+button {
+  transition: background 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background: #b0b0b0;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled),
+button:focus:not(:disabled) {
+  background: #0056b3;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+}
+
+.text-blue-600 {
+  color: #007bff;
+  transition: color 0.2s;
+}
+
+.text-blue-600:hover,
+.text-blue-600:focus {
+  color: #0056b3;
+  text-decoration: underline;
+}

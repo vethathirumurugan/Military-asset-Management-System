@@ -1,0 +1,98 @@
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 1.5rem 2rem;
+  max-width: 400px;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card label {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.card select,
+.card input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  font-size: 1rem;
+}
+
+.card select:focus,
+.card input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.15);
+  outline: none;
+}
+
+.card button {
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.card button:hover,
+.card button:focus {
+  background: #0056b3;
+  box-shadow: 0 2px 8px rgba(0,123,255,0.10);
+}
+
+.msg {
+  color: #d32f2f;
+  margin-bottom: 1rem;
+  min-height: 1.2em;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.table th, .table td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.table th {
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.table tr:hover {
+  background: #eaf4ff;
+  transition: background 0.2s;
+}
+
+.table button {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.table button:hover,
+.table button:focus {
+  background: #218838;
+  box-shadow: 0 2px 8px rgba(40,167,69,0.10);
+}
